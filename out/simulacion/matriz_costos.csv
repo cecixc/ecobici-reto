@@ -1,0 +1,6 @@
+estrategia,Normal,Demanda alta (+20%),Demanda baja (−20%),Lluvia (−22%),Tráfico (camión hasta 60 min tarde)
+Sin intervención,450.6,578.5,320.9,305.2,448.3
+Operador actual,368.4,493.0,247.2,233.5,367.0
+P1: solo inventario,346.7,473.6,221.8,207.2,344.6
+P2: 1 ronda (9 h),257.6,369.0,159.9,149.6,287.8
+P2: 2 rondas (9 y 17 h),211.3,309.5,129.2,121.2,246.6

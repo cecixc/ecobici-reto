@@ -1,0 +1,6 @@
+estrategia,Laplace (promedio),Wald (peor caso),Hurwicz (α = 0.5),Savage (máx. arrepentimiento)
+Sin intervención,420.7,578.5,441.8,269.0
+Operador actual,341.8,493.0,363.2,183.5
+P1: solo inventario,318.8,473.6,340.4,164.1
+P2: 1 ronda (9 h),244.8,369.0,259.3,59.5
+P2: 2 rondas (9 y 17 h),203.6,309.5,215.4,0.0

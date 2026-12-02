@@ -9,6 +9,7 @@ from scipy.linalg import expm
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
 import warnings
 
 # Ignorar avisos falsos de numpy en Mac al multiplicar matrices (los resultados salen bien)
@@ -416,6 +417,19 @@ for s in NODOS:
 PR = pd.DataFrame(pr).sort_values("E_fallas_sin_intervencion", ascending=False)
 PR.insert(0, "prioridad", range(1, len(PR) + 1))
 PR.to_csv(f"{args.out}/prioridad_rotacion.csv", index=False)
+
+
+# Guardar las políticas de cada estrategia para la simulación de la Etapa 4
+
+filas = []
+for s in NODOS:
+    filas.append(dict(estrategia="P1", codigo=s, x_05h=X1[s], hora="", objetivo=""))
+for R in range(1, MAX_RONDAS + 1):
+    r = resolver(mejor[R], C_BASE)
+    for s in NODOS:
+        for h, y in zip(r["horas"], r["y"][s]):
+            filas.append(dict(estrategia=f"P2_{R}", codigo=s, x_05h=r["x"][s], hora=h, objetivo=y))
+pd.DataFrame(filas).to_csv(f"{args.out}/politicas.csv", index=False)
 
 
 # ---------- Figuras ----------

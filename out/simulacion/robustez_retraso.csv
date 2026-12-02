@@ -1,0 +1,22 @@
+retraso_max_min,estrategia,fallas,ic95
+0,Operador actual,334.6,3.7
+0,P2: 1 ronda (9 h),227.6,3.2
+0,P2: 2 rondas (9 y 17 h),159.9,2.7
+15,Operador actual,335.5,3.7
+15,P2: 1 ronda (9 h),233.2,3.3
+15,P2: 2 rondas (9 y 17 h),163.4,2.7
+30,Operador actual,335.5,3.7
+30,P2: 1 ronda (9 h),240.9,3.3
+30,P2: 2 rondas (9 y 17 h),170.3,2.7
+45,Operador actual,335.5,3.7
+45,P2: 1 ronda (9 h),249.4,3.3
+45,P2: 2 rondas (9 y 17 h),179.3,2.8
+60,Operador actual,335.5,3.7
+60,P2: 1 ronda (9 h),258.2,3.3
+60,P2: 2 rondas (9 y 17 h),190.1,2.9
+90,Operador actual,335.5,3.7
+90,P2: 1 ronda (9 h),274.6,3.5
+90,P2: 2 rondas (9 y 17 h),212.6,3.0
+120,Operador actual,335.5,3.7
+120,P2: 1 ronda (9 h),291.2,3.6
+120,P2: 2 rondas (9 y 17 h),234.5,3.2
