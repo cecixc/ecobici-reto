@@ -106,8 +106,6 @@ ESTRATEGIAS = {
     "P1: solo inventario": dict(x0=politica("P1")[0], rondas=[], operador=False),
     "P2: 1 ronda (9 h)": dict(zip(["x0", "rondas"], politica("P2_1")), operador=False),
     "P2: 2 rondas (9 y 17 h)": dict(zip(["x0", "rondas"], politica("P2_2")), operador=False),
-    # Aquí se agrega la estrategia asignada por el curso cuando la tengamos, con el mismo formato:
-    # "Asignada: ...": dict(x0=..., rondas=[(hora, objetivos), ...], operador=False),
 }
 
 # Movimientos netos del operador por hora y estación (igual que en la Etapa 3)
